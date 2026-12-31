@@ -28,6 +28,7 @@ Notable **local** changes versus upstream
 
 - Keys intended to be encrypted at rest (Fernet) through the local key store path.
 - Proxy may require bearer token via `LLM_KEYPOOL_PROXY_TOKEN` / `LLM_KEYPOOL_AUTH_TOKEN`.
+- Raised runtime dependency floors to patched releases (`langchain-core`, `langsmith`, `starlette`, `anyio`, `certifi`, `idna`, `urllib3`) and dropped `orjson` by moving LangSmith onto `meteorjson`.
 
 ### Verified test snapshot (2026-09-17, Europe/Dublin)
 
