@@ -1,0 +1,2 @@
+# Cloudflare dashboard returns 403 to CI bots but works in a browser.
+^https://dash\.cloudflare\.com/?$
